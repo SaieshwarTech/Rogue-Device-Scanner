@@ -6,18 +6,18 @@
 [![License](https://img.shields.io/badge/license-MIT-lightgrey.svg)](LICENSE)
 [![Made by SaieshwarTech](https://img.shields.io/badge/made%20by-SaieshwarTech-black.svg)](https://github.com/SaieshwarTech)
 
-> Secure ESP32-based embedded system demonstrating practical IoT security.
+> ESP32 IoT security project (Arduino/C++): Scans BLE/Wi-Fi MACs, flags unknown devices entering a room
 
-An **ESP32 IoT security** project focused on secure-by-design embedded firmware: integrity, authentication and tamper-evidence.
+An **ESP32 IoT security** project focused on asset tracking, unauthorized-device detection.
 Part of a 131-project IoT & hardware-security collection by **SaieshwarTech**.
 
 ---
 
 ## Concept
-Secure ESP32-based embedded system demonstrating practical IoT security.
+Scans BLE/Wi-Fi MACs, flags unknown devices entering a room.
 
 ## Security Angle
-Secure-by-design embedded firmware: integrity, authentication and tamper-evidence.
+Asset tracking, unauthorized-device detection.
 
 ## Hardware
 `ESP32`
@@ -53,8 +53,13 @@ Rogue-Device-Scanner/
 - Hash any UIDs/PINs; use **TLS** or **signed payloads** for telemetry.
 - Attack-style tooling (scanning, jamming/deauth detection, honeypots) — **authorized networks only**.
 
+## Keywords
+Rogue Device / MAC Presence Scanner · ESP32 · ESP32 · Asset tracking, unauthorized-device detection. · Arduino · C++ ·
+IoT security · embedded systems · hardware security · firmware · cybersecurity ·
+Espressif ESP32 · secure IoT · esp32 · esp32-arduino · iot · iot-security · internet-of-things · embedded · embedded-systems · arduino · cybersecurity · security
+
 ## Topics
-`esp32` `iot` `iot-security` `embedded` `arduino` `cybersecurity` `hardware-security` `firmware` `rogue` `device` `scanner`
+`esp32` `esp32-arduino` `iot` `iot-security` `internet-of-things` `embedded` `embedded-systems` `arduino` `cybersecurity` `security` `hardware-security` `firmware` `espressif` `microcontroller` `ble` `wifi` `can-bus` `scanner` `authentication` `rogue`
 
 ---
 
